@@ -2,7 +2,7 @@
 
 ## Overview
 
-CineMatch AI is a content-based movie recommendation system that suggests movies based on user preferences and movie similarity. The system utilizes machine learning techniques and cosine similarity to recommend relevant movies, helping users discover new content tailored to their interests.
+This is a AI content-based movie recommendation system that suggests movies based on user preferences and movie similarity. The system utilizes machine learning techniques and cosine similarity to recommend relevant movies, helping users discover new content tailored to their interests.
 
 ## Features
 
